@@ -116,20 +116,15 @@ export const de: Dictionary = {
       {
         name: 'Growth',
         desc: 'Für etablierte Reseller mit stabilem Kundenstamm.',
-        features: ['300 Credits inklusive', 'Bis zu 10 Subreseller', 'Sammelaktionen für Lines', 'Priorisierter Support'],
+        features: ['240 Credits inklusive', 'Bis zu 10 Subreseller', 'Sammelaktionen für Lines', 'Priorisierter Support'],
       },
       {
         name: 'Professional',
         desc: 'Für Reseller mit eigenem Subreseller-Netzwerk.',
-        features: ['600 Credits inklusive', 'Bis zu 50 Subreseller', 'Individuelle Subreseller-Preise', 'API-Zugang'],
-      },
-      {
-        name: 'Wholesale',
-        desc: 'Für Distributoren und Volumenpartner.',
-        features: ['Ab 1.200 Credits', 'Unbegrenzte Subreseller', 'White-Label-Panel', 'Persönlicher Account-Manager'],
+        features: ['360 Credits inklusive', 'Bis zu 50 Subreseller', 'Individuelle Subreseller-Preise', 'API-Zugang'],
       },
     ],
-    note: 'Preise zzgl. MwSt. Volumen über 1.200 Credits wird individuell angeboten.',
+    note: 'Preise in USD, zzgl. MwSt.',
   },
   faq: {
     eyebrow: 'FAQ',
@@ -153,7 +148,7 @@ export const de: Dictionary = {
       },
       {
         q: 'Kann ich das Panel als White-Label nutzen?',
-        a: 'Ja. Mit dem Wholesale-Paket nutzen Sie eigene Domain, eigenes Logo und eigene Farben.',
+        a: 'Ja. Mit dem Professional-Paket nutzen Sie eigene Domain, eigenes Logo und eigene Farben.',
       },
       {
         q: 'Wer ist für die Inhalte verantwortlich?',

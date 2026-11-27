@@ -33,7 +33,7 @@ export function StructuredData() {
           '@type': 'Offer',
           name: `${en.pricing.tiers[i].name} — ${pack.credits} credits`,
           price: pack.price,
-          priceCurrency: 'EUR',
+          priceCurrency: 'USD',
           availability: 'https://schema.org/InStock',
         })),
       },

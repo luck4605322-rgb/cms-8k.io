@@ -17,10 +17,9 @@ export type Locale = (typeof locales)[number]['code']
 export const dictionaries: Record<Locale, Dictionary> = { en, de, fr, es, it }
 
 export const creditPacks = [
-  { credits: 120, price: 96 },
-  { credits: 300, price: 210 },
-  { credits: 600, price: 360 },
-  { credits: 1200, price: 600 },
+  { credits: 120, price: 230 },
+  { credits: 240, price: 450 },
+  { credits: 360, price: 670 },
 ] as const
 
 export type { Dictionary }

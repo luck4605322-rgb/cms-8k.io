@@ -116,20 +116,15 @@ export const es: Dictionary = {
       {
         name: 'Growth',
         desc: 'Para revendedores consolidados con una base estable.',
-        features: ['300 créditos incluidos', 'Hasta 10 subrevendedores', 'Acciones masivas sobre líneas', 'Soporte prioritario'],
+        features: ['240 créditos incluidos', 'Hasta 10 subrevendedores', 'Acciones masivas sobre líneas', 'Soporte prioritario'],
       },
       {
         name: 'Professional',
         desc: 'Para revendedores con red de subrevendedores.',
-        features: ['600 créditos incluidos', 'Hasta 50 subrevendedores', 'Precios personalizados por subrevendedor', 'Acceso a API'],
-      },
-      {
-        name: 'Wholesale',
-        desc: 'Para distribuidores y socios de gran volumen.',
-        features: ['Desde 1.200 créditos', 'Subrevendedores ilimitados', 'Panel de marca blanca', 'Gestor de cuenta dedicado'],
+        features: ['360 créditos incluidos', 'Hasta 50 subrevendedores', 'Precios personalizados por subrevendedor', 'Acceso a API'],
       },
     ],
-    note: 'Precios sin IVA. Los volúmenes superiores a 1.200 créditos se presupuestan individualmente.',
+    note: 'Precios en USD, sin IVA.',
   },
   faq: {
     eyebrow: 'FAQ',
@@ -153,7 +148,7 @@ export const es: Dictionary = {
       },
       {
         q: '¿Puedo usar el panel con mi propia marca?',
-        a: 'Sí. Con el paquete Wholesale usas tu propio dominio, logotipo y colores.',
+        a: 'Sí. Con el paquete Professional usas tu propio dominio, logotipo y colores.',
       },
       {
         q: '¿Quién es responsable del contenido?',

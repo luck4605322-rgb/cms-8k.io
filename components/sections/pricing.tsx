@@ -11,8 +11,8 @@ const POPULAR_INDEX = 1
 
 export function Pricing() {
   const { t, intl } = useLocale()
-  const money = new Intl.NumberFormat(intl, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 })
-  const unit = new Intl.NumberFormat(intl, { style: 'currency', currency: 'EUR', minimumFractionDigits: 2 })
+  const money = new Intl.NumberFormat(intl, { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })
+  const unit = new Intl.NumberFormat(intl, { style: 'currency', currency: 'USD', minimumFractionDigits: 2 })
   const count = new Intl.NumberFormat(intl)
 
   return (
@@ -25,11 +25,10 @@ export function Pricing() {
           subtitle={t.pricing.subtitle}
         />
 
-        <ul className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <ul className="grid gap-4 md:grid-cols-3">
           {creditPacks.map((pack, i) => {
             const tier = t.pricing.tiers[i]
             const popular = i === POPULAR_INDEX
-            const isLast = i === creditPacks.length - 1
             return (
               <li
                 key={pack.credits}
@@ -49,13 +48,9 @@ export function Pricing() {
 
                 <div className="flex flex-col gap-1">
                   <p className="font-mono text-sm text-muted-foreground">
-                    {count.format(pack.credits)}
-                    {isLast ? '+' : ''} {t.pricing.credits}
+                    {count.format(pack.credits)} {t.pricing.credits}
                   </p>
-                  <p className="flex items-baseline gap-2">
-                    {isLast && <span className="text-sm text-muted-foreground">{t.pricing.from}</span>}
-                    <span className="font-mono text-4xl font-semibold tracking-tight">{money.format(pack.price)}</span>
-                  </p>
+                  <p className="font-mono text-4xl font-semibold tracking-tight">{money.format(pack.price)}</p>
                   <p className="text-sm text-muted-foreground">
                     <span className="font-mono text-foreground">{unit.format(pack.price / pack.credits)}</span>{' '}
                     {t.pricing.perCredit}
@@ -74,13 +69,13 @@ export function Pricing() {
                 </ul>
 
                 <a
-                  href={isLast ? '#contact' : '#signup'}
+                  href="#signup"
                   className={cn(
                     buttonVariants({ variant: popular ? 'default' : 'outline' }),
                     'h-10 w-full px-4',
                   )}
                 >
-                  {isLast ? t.pricing.contact : t.pricing.cta}
+                  {t.pricing.cta}
                 </a>
               </li>
             )

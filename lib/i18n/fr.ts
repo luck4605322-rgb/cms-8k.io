@@ -116,20 +116,15 @@ export const fr: Dictionary = {
       {
         name: 'Growth',
         desc: 'Pour les revendeurs établis avec une base stable.',
-        features: ['300 crédits inclus', 'Jusqu’à 10 sous-revendeurs', 'Actions groupées sur les lignes', 'Support prioritaire'],
+        features: ['240 crédits inclus', 'Jusqu’à 10 sous-revendeurs', 'Actions groupées sur les lignes', 'Support prioritaire'],
       },
       {
         name: 'Professional',
         desc: 'Pour les revendeurs qui gèrent un réseau de sous-revendeurs.',
-        features: ['600 crédits inclus', 'Jusqu’à 50 sous-revendeurs', 'Tarifs personnalisés par sous-revendeur', 'Accès API'],
-      },
-      {
-        name: 'Wholesale',
-        desc: 'Pour les distributeurs et partenaires à fort volume.',
-        features: ['1 200 crédits et plus', 'Sous-revendeurs illimités', 'Panel en marque blanche', 'Gestionnaire de compte dédié'],
+        features: ['360 crédits inclus', 'Jusqu’à 50 sous-revendeurs', 'Tarifs personnalisés par sous-revendeur', 'Accès API'],
       },
     ],
-    note: 'Prix hors TVA. Les volumes au-delà de 1 200 crédits font l’objet d’un devis.',
+    note: 'Prix en USD, hors TVA.',
   },
   faq: {
     eyebrow: 'FAQ',
@@ -153,7 +148,7 @@ export const fr: Dictionary = {
       },
       {
         q: 'Puis-je utiliser le panel en marque blanche ?',
-        a: 'Oui. Avec le pack Wholesale, vous utilisez votre propre domaine, logo et couleurs.',
+        a: 'Oui. Avec le pack Professional, vous utilisez votre propre domaine, logo et couleurs.',
       },
       {
         q: 'Qui est responsable des contenus ?',

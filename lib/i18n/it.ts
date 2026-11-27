@@ -116,20 +116,15 @@ export const it: Dictionary = {
       {
         name: 'Growth',
         desc: 'Per rivenditori affermati con una base stabile.',
-        features: ['300 crediti inclusi', 'Fino a 10 subrivenditori', 'Azioni massive sulle linee', 'Supporto prioritario'],
+        features: ['240 crediti inclusi', 'Fino a 10 subrivenditori', 'Azioni massive sulle linee', 'Supporto prioritario'],
       },
       {
         name: 'Professional',
         desc: 'Per rivenditori con una rete di subrivenditori.',
-        features: ['600 crediti inclusi', 'Fino a 50 subrivenditori', 'Prezzi personalizzati per subrivenditore', 'Accesso API'],
-      },
-      {
-        name: 'Wholesale',
-        desc: 'Per distributori e partner ad alto volume.',
-        features: ['Da 1.200 crediti', 'Subrivenditori illimitati', 'Pannello white-label', 'Account manager dedicato'],
+        features: ['360 crediti inclusi', 'Fino a 50 subrivenditori', 'Prezzi personalizzati per subrivenditore', 'Accesso API'],
       },
     ],
-    note: 'Prezzi IVA esclusa. Volumi oltre 1.200 crediti su preventivo.',
+    note: 'Prezzi in USD, IVA esclusa.',
   },
   faq: {
     eyebrow: 'FAQ',
@@ -153,7 +148,7 @@ export const it: Dictionary = {
       },
       {
         q: 'Posso usare il pannello in white-label?',
-        a: 'Sì. Con il pacchetto Wholesale usi il tuo dominio, logo e colori.',
+        a: 'Sì. Con il pacchetto Professional usi il tuo dominio, logo e colori.',
       },
       {
         q: 'Chi è responsabile dei contenuti?',

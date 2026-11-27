@@ -114,20 +114,15 @@ export const en = {
       {
         name: 'Growth',
         desc: 'For established resellers with a steady base.',
-        features: ['300 credits included', 'Up to 10 subsellers', 'Bulk line actions', 'Priority support'],
+        features: ['240 credits included', 'Up to 10 subsellers', 'Bulk line actions', 'Priority support'],
       },
       {
         name: 'Professional',
         desc: 'For resellers running subseller networks.',
-        features: ['600 credits included', 'Up to 50 subsellers', 'Custom subseller pricing', 'API access'],
-      },
-      {
-        name: 'Wholesale',
-        desc: 'For distributors and volume partners.',
-        features: ['1,200+ credits', 'Unlimited subsellers', 'White-label panel', 'Dedicated account manager'],
+        features: ['360 credits included', 'Up to 50 subsellers', 'Custom subseller pricing', 'API access'],
       },
     ],
-    note: 'Prices exclude VAT. Volume above 1,200 credits is quoted individually.',
+    note: 'Prices in USD, excluding VAT.',
   },
   faq: {
     eyebrow: 'FAQ',
@@ -151,7 +146,7 @@ export const en = {
       },
       {
         q: 'Can I white-label the panel?',
-        a: 'Yes. On the Wholesale pack you can use your own domain, logo and colours.',
+        a: 'Yes. On the Professional pack you can use your own domain, logo and colours.',
       },
       {
         q: 'Who is responsible for content?',
