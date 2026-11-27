@@ -1,4 +1,5 @@
 import { LocaleProvider } from '@/components/locale-provider'
+import { ConsoleShowcase } from '@/components/sections/console-showcase'
 import { Faq } from '@/components/sections/faq'
 import { FinalCta } from '@/components/sections/final-cta'
 import { Hero } from '@/components/sections/hero'
@@ -17,6 +18,7 @@ export default function Page() {
       <main>
         <Hero />
         <Platform />
+        <ConsoleShowcase />
         <Hierarchy />
         <Pricing />
         <Faq />
