@@ -95,7 +95,7 @@ export const fr: Dictionary = {
       cols: ['Identifiant', 'Format', 'Expiration', 'Bouquet', 'Sous-revendeur', 'Statut', 'Conn.', 'Pays'],
     },
     status: { online: 'En ligne', offline: 'Hors ligne' },
-    note: "Aperçu de l'interface avec des données d'exemple.",
+    note: 'Captures du panel. Certaines zones de contenu sont floutées.',
   },
   pricing: {
     eyebrow: 'Packs de crédits',

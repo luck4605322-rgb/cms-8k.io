@@ -95,7 +95,7 @@ export const es: Dictionary = {
       cols: ['Usuario', 'Formato', 'Caduca', 'Bouquet', 'Subrevendedor', 'Estado', 'Con.', 'País'],
     },
     status: { online: 'En línea', offline: 'Desconectada' },
-    note: 'Vista previa de la interfaz con datos de ejemplo.',
+    note: 'Capturas del panel. Algunas zonas de contenido están difuminadas.',
   },
   pricing: {
     eyebrow: 'Paquetes de créditos',

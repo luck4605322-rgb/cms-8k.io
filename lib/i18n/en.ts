@@ -93,7 +93,7 @@ export const en = {
       cols: ['Username', 'Format', 'Expires', 'Bouquet', 'Subseller', 'Status', 'Conn.', 'Country'],
     },
     status: { online: 'Online', offline: 'Offline' },
-    note: 'Interface preview with sample data.',
+    note: 'Panel screenshots. Some content areas are blurred.',
   },
   pricing: {
     eyebrow: 'Credit packs',

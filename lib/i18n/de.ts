@@ -95,7 +95,7 @@ export const de: Dictionary = {
       cols: ['Benutzername', 'Format', 'Ablauf', 'Bouquet', 'Subreseller', 'Status', 'Verb.', 'Land'],
     },
     status: { online: 'Online', offline: 'Offline' },
-    note: 'Oberflächenvorschau mit Beispieldaten.',
+    note: 'Screenshots des Panels. Einige Inhaltsbereiche sind unkenntlich gemacht.',
   },
   pricing: {
     eyebrow: 'Credit-Pakete',
