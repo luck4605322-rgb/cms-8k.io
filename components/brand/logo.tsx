@@ -1,20 +1,5 @@
 import { cn } from '@/lib/utils'
 
-const meshNodes: [number, number][] = [
-  [16, 6],
-  [26, 6],
-  [6, 16],
-  [16, 16],
-  [26, 16],
-  [16, 26],
-]
-
-const anchorNodes: [number, number][] = [
-  [6, 6],
-  [6, 26],
-  [26, 26],
-]
-
 export function LinemeshMark({ className }: { className?: string }) {
   return (
     <svg
@@ -23,26 +8,19 @@ export function LinemeshMark({ className }: { className?: string }) {
       aria-hidden="true"
       className={cn('size-7 shrink-0', className)}
     >
+      <path d="M7 25 25 7" stroke="var(--primary)" strokeOpacity="0.45" strokeWidth="1.5" strokeLinecap="round" />
       <path
-        d="M6 16 16 6M6 26 26 6M16 26 26 16"
+        d="M7 7v18h18"
         stroke="var(--primary)"
-        strokeOpacity="0.5"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-      <path
-        d="M6 6v20h20"
-        stroke="var(--primary)"
-        strokeWidth="2.75"
+        strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      {meshNodes.map(([cx, cy]) => (
-        <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="2" fill="var(--primary)" />
-      ))}
-      {anchorNodes.map(([cx, cy]) => (
-        <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="2.75" fill="var(--foreground)" />
-      ))}
+      <circle cx="16" cy="16" r="1.75" fill="var(--primary)" />
+      <circle cx="7" cy="7" r="2.5" fill="var(--primary)" />
+      <circle cx="25" cy="25" r="2.5" fill="var(--primary)" />
+      <circle cx="25" cy="7" r="2.5" fill="var(--primary)" />
+      <circle cx="7" cy="25" r="3" fill="var(--foreground)" />
     </svg>
   )
 }

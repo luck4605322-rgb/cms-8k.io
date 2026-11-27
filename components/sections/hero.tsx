@@ -4,7 +4,7 @@ import { ArrowRight, Check } from 'lucide-react'
 import { buttonVariants } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import { useLocale } from '../locale-provider'
-import Image from 'next/image'
+import { ConsolePreview } from './console-preview'
 
 export function Hero() {
   const { t, intl } = useLocale()
@@ -55,18 +55,9 @@ export function Hero() {
               ))}
             </ul>
           </div>
-          <figure className="w-full flex-1 overflow-hidden rounded-xl border border-border bg-card shadow-2xl shadow-black/40 lg:flex-[1.15]">
-            <Image
-              src="/images/panel-dashboard.png"
-              alt={t.showcase.title}
-              width={2103}
-              height={1091}
-              unoptimized
-              priority
-              sizes="(min-width: 1024px) 680px, 100vw"
-              className="block h-auto w-full"
-            />
-          </figure>
+          <div className="w-full max-w-lg flex-1 lg:max-w-none">
+            <ConsolePreview />
+          </div>
         </div>
 
         <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border md:grid-cols-4">

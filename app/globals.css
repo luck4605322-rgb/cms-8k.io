@@ -33,28 +33,28 @@
   --radius-2xl: calc(var(--radius) * 1.8);
 }
 
-/* Linemesh is a dark-only infrastructure brand */
+/* Linemesh is a dark-only brand: graphite base with restrained champagne-gold accents */
 :root {
   color-scheme: dark;
-  --background: #0a1220;
-  --foreground: #e6ecf5;
-  --card: #0f1a2c;
-  --card-foreground: #e6ecf5;
-  --popover: #0f1a2c;
-  --popover-foreground: #e6ecf5;
-  --primary: #3d7bfa;
-  --primary-foreground: #f5f8ff;
-  --secondary: #16233a;
-  --secondary-foreground: #e6ecf5;
-  --muted: #16233a;
-  --muted-foreground: #8b9bb4;
-  --accent: #16233a;
-  --accent-foreground: #e6ecf5;
+  --background: #0b0c0f;
+  --foreground: #ecebe6;
+  --card: #121418;
+  --card-foreground: #ecebe6;
+  --popover: #121418;
+  --popover-foreground: #ecebe6;
+  --primary: #c9a96e;
+  --primary-foreground: #16130c;
+  --secondary: #1a1c21;
+  --secondary-foreground: #ecebe6;
+  --muted: #1a1c21;
+  --muted-foreground: #9d9a92;
+  --accent: #1a1c21;
+  --accent-foreground: #ecebe6;
   --destructive: #f87171;
-  --signal: #34d3b4;
-  --border: #1d2b42;
-  --input: #22324c;
-  --ring: #3d7bfa;
+  --signal: #7cc4a0;
+  --border: #25272d;
+  --input: #2e3138;
+  --ring: #c9a96e;
   --radius: 0.625rem;
 }
 
@@ -72,7 +72,7 @@
 
 @utility mesh-grid {
   background-image:
-    linear-gradient(to right, rgb(61 123 250 / 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(61 123 250 / 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgb(201 169 110 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(201 169 110 / 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
 }
