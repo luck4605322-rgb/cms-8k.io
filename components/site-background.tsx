@@ -165,8 +165,8 @@ export function SiteBackground() {
         sizes="100vw"
         className="object-cover object-center"
       />
-      <div className="absolute inset-0 bg-background/[0.79]" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(11,12,15,0.55)_75%)]" />
+      <div className="absolute inset-0 bg-background/[0.685]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(11,12,15,0.4)_75%)]" />
       <canvas ref={canvasRef} className="absolute inset-0 size-full opacity-70" />
     </div>
   )
