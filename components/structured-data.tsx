@@ -1,6 +1,7 @@
 import { creditPacks, dictionaries, type Locale } from '@/lib/i18n'
 
-import { SALES_EMAIL, SITE_NAME, SITE_URL } from '@/lib/site-config'
+import { TELEGRAM_URL, WHATSAPP_E164, WHATSAPP_URL } from '@/lib/contact'
+import { SITE_NAME, SITE_URL } from '@/lib/site-config'
 
 const LANGUAGES = [
   { code: 'en', name: 'English' },
@@ -34,10 +35,12 @@ export function StructuredData({ locale }: { locale: Locale }) {
         image: logoUrl,
         areaServed: ['EU', 'Worldwide'],
         knowsLanguage: LANGUAGES.map((l) => l.code),
+        sameAs: [TELEGRAM_URL],
         contactPoint: {
           '@type': 'ContactPoint',
           contactType: 'sales',
-          email: SALES_EMAIL,
+          telephone: WHATSAPP_E164,
+          url: WHATSAPP_URL,
           hoursAvailable: {
             '@type': 'OpeningHoursSpecification',
             dayOfWeek: [
