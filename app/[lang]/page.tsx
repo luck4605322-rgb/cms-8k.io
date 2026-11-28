@@ -1,3 +1,4 @@
+import { notFound } from 'next/navigation'
 import { LocaleProvider } from '@/components/locale-provider'
 import { Billing } from '@/components/sections/billing'
 import { ConsoleShowcase } from '@/components/sections/console-showcase'
@@ -13,12 +14,16 @@ import { SiteBackground } from '@/components/site-background'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { StructuredData } from '@/components/structured-data'
+import { isLocale } from '@/lib/i18n'
 
-export default function Page() {
+export default async function Page({ params }: PageProps<'/[lang]'>) {
+  const { lang } = await params
+  if (!isLocale(lang)) notFound()
+
   return (
-    <LocaleProvider>
+    <LocaleProvider locale={lang}>
       <EnquiryProvider>
-      <StructuredData />
+      <StructuredData locale={lang} />
       <SiteBackground />
       <SiteHeader />
       <main>

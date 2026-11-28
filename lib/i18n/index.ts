@@ -15,6 +15,10 @@ export const locales = [
 
 export type Locale = (typeof locales)[number]['code']
 
+export function isLocale(value: string): value is Locale {
+  return locales.some((l) => l.code === value)
+}
+
 export type Dictionary = BaseDictionary & Extras
 
 export const dictionaries: Record<Locale, Dictionary> = {

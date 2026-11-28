@@ -1,0 +1,17 @@
+import type { MetadataRoute } from 'next'
+import { locales } from '@/lib/i18n'
+import { SITE_URL } from '@/lib/site-config'
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const languages = {
+    ...Object.fromEntries(locales.map((l) => [l.code, `${SITE_URL}/${l.code}`])),
+    'x-default': SITE_URL,
+  }
+
+  return locales.map((l) => ({
+    url: `${SITE_URL}/${l.code}`,
+    changeFrequency: 'weekly',
+    priority: l.code === 'en' ? 1 : 0.9,
+    alternates: { languages },
+  }))
+}

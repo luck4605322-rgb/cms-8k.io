@@ -1,5 +1,4 @@
-import { creditPacks } from '@/lib/i18n'
-import { en } from '@/lib/i18n/en'
+import { creditPacks, dictionaries, type Locale } from '@/lib/i18n'
 
 import { SALES_EMAIL, SITE_NAME, SITE_URL } from '@/lib/site-config'
 
@@ -12,7 +11,9 @@ const LANGUAGES = [
 ]
 
 // Ratings and reviews are intentionally omitted: only publish them once real, verifiable customer reviews exist.
-export function StructuredData() {
+export function StructuredData({ locale }: { locale: Locale }) {
+  const t = dictionaries[locale]
+  const pageUrl = `${SITE_URL}/${locale}`
   const orgId = `${SITE_URL}/#organization`
   const logoUrl = `${SITE_URL}/icon.png`
 
@@ -68,11 +69,11 @@ export function StructuredData() {
       },
       {
         '@type': 'Product',
-        '@id': `${SITE_URL}/#credit-packs`,
+        '@id': `${pageUrl}#credit-packs`,
         name: `${SITE_NAME} Credit Packs`,
-        description: `${en.pricing.subtitle} Prices in USD, excluding VAT.`,
+        description: `${t.pricing.subtitle} Prices in USD, excluding VAT.`,
         image: logoUrl,
-        url: `${SITE_URL}/#credits`,
+        url: `${pageUrl}#credits`,
         brand: { '@type': 'Brand', name: SITE_NAME },
         offers: {
           '@type': 'AggregateOffer',
@@ -82,9 +83,9 @@ export function StructuredData() {
           offerCount: creditPacks.length,
           offers: creditPacks.map((pack, i) => ({
             '@type': 'Offer',
-            name: `${en.pricing.tiers[i].name} — ${pack.credits} credits`,
+            name: `${t.pricing.tiers[i].name} — ${pack.credits} credits`,
             sku: `credits-${pack.credits}`,
-            url: `${SITE_URL}/#credits`,
+            url: `${pageUrl}#credits`,
             price: pack.price.toFixed(2),
             priceCurrency: 'USD',
             priceSpecification: {
@@ -105,9 +106,9 @@ export function StructuredData() {
       },
       {
         '@type': 'FAQPage',
-        '@id': `${SITE_URL}/#faq`,
-        inLanguage: 'en',
-        mainEntity: en.faq.items.map((item) => ({
+        '@id': `${pageUrl}#faq`,
+        inLanguage: locale,
+        mainEntity: t.faq.items.map((item) => ({
           '@type': 'Question',
           name: item.q,
           acceptedAnswer: { '@type': 'Answer', text: item.a },
