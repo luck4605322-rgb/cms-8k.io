@@ -1,31 +1,21 @@
 'use client'
 
+import { GENERAL_MESSAGE, whatsappUrl } from '@/lib/contact'
 import { siteLinks } from '@/lib/site-links'
-import { useEnquiry } from './enquiry/enquiry-provider'
 import { useLocale } from './locale-provider'
 
 export function SignInLink({ className, onNavigate }: { className?: string; onNavigate?: () => void }) {
   const { t } = useLocale()
-  const { openEnquiry } = useEnquiry()
-
-  if (siteLinks.panel) {
-    return (
-      <a href={siteLinks.panel} className={className} onClick={onNavigate}>
-        {t.nav.signIn}
-      </a>
-    )
-  }
+  const external = !siteLinks.panel
 
   return (
-    <button
-      type="button"
+    <a
+      href={siteLinks.panel || whatsappUrl(GENERAL_MESSAGE)}
       className={className}
-      onClick={() => {
-        onNavigate?.()
-        openEnquiry({ mode: 'account' })
-      }}
+      onClick={onNavigate}
+      {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
     >
       {t.nav.signIn}
-    </button>
+    </a>
   )
 }

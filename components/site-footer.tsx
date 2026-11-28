@@ -1,12 +1,11 @@
 'use client'
 
-import { ArrowRight, Clock } from 'lucide-react'
+import { Clock } from 'lucide-react'
 import { LinemeshLogo } from '@/components/brand/logo'
+import { GENERAL_MESSAGE, whatsappUrl } from '@/lib/contact'
 import { SITE_DOMAIN, SITE_URL } from '@/lib/site-config'
-import { buttonVariants } from '@/components/ui/button'
 import { siteLinks } from '@/lib/site-links'
-import { cn } from '@/lib/utils'
-import { useEnquiry } from './enquiry/enquiry-provider'
+import { ContactButtons } from './contact/contact-buttons'
 import { useLocale } from './locale-provider'
 
 const productHrefs = ['#platform', '#credits', '#subsellers', '#faq']
@@ -15,7 +14,6 @@ const companyHrefs = ['#platform', '', siteLinks.terms, siteLinks.privacy]
 
 export function SiteFooter() {
   const { t } = useLocale()
-  const { openEnquiry } = useEnquiry()
   const f = t.footerPlus
 
   const groups = [
@@ -68,14 +66,7 @@ export function SiteFooter() {
               <Clock className="size-3.5 shrink-0 text-primary" aria-hidden="true" />
               {f.hours}
             </p>
-            <button
-              type="button"
-              onClick={() => openEnquiry({ mode: 'sales' })}
-              className={cn(buttonVariants(), 'h-10 w-full px-4')}
-            >
-              {f.deskCta}
-              <ArrowRight data-icon="inline-end" aria-hidden="true" />
-            </button>
+            <ContactButtons />
           </div>
         </div>
 
@@ -89,9 +80,9 @@ export function SiteFooter() {
                   if (i === 1) {
                     return (
                       <li key={label}>
-                        <button type="button" onClick={() => openEnquiry({ mode: 'sales' })} className={linkClass}>
+                        <a href={whatsappUrl(GENERAL_MESSAGE)} target="_blank" rel="noopener noreferrer" className={linkClass}>
                           {label}
-                        </button>
+                        </a>
                       </li>
                     )
                   }

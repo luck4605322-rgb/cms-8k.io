@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { FloatingContact } from '@/components/contact/floating-contact'
 import { LocaleProvider } from '@/components/locale-provider'
 import { Billing } from '@/components/sections/billing'
 import { ConsoleShowcase } from '@/components/sections/console-showcase'
@@ -38,6 +39,7 @@ export default async function Page({ params }: PageProps<'/[lang]'>) {
         <FinalCta />
       </main>
       <SiteFooter />
+      <FloatingContact />
       </EnquiryProvider>
     </LocaleProvider>
   )

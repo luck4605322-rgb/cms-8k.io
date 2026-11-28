@@ -1,10 +1,10 @@
 'use client'
 
-import { ArrowRight, Check, Minus } from 'lucide-react'
-import { buttonVariants } from '@/components/ui/button'
+import { Check, Minus } from 'lucide-react'
+import { packMessage, VOLUME_MESSAGE } from '@/lib/contact'
 import { creditPacks, fill } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
-import { useEnquiry } from '../enquiry/enquiry-provider'
+import { ContactButtons } from '../contact/contact-buttons'
 import { useLocale } from '../locale-provider'
 import { SectionHeading } from './section-heading'
 
@@ -30,7 +30,6 @@ const BEST_UNIT_INDEX = 2
 
 export function Pricing() {
   const { t, intl } = useLocale()
-  const { openEnquiry } = useEnquiry()
   const money = new Intl.NumberFormat(intl, { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })
   const unit = new Intl.NumberFormat(intl, { style: 'currency', currency: 'USD', minimumFractionDigits: 2 })
   const count = new Intl.NumberFormat(intl)
@@ -125,14 +124,10 @@ export function Pricing() {
                     ))}
                   </ul>
 
-                  <button
-                    type="button"
-                    onClick={() => openEnquiry({ pack: i as 0 | 1 | 2, mode: 'account' })}
-                    className={cn(buttonVariants({ variant: popular ? 'default' : 'outline' }), 'h-10 w-full px-4')}
-                  >
-                    {t.pricing.cta}
-                    <ArrowRight data-icon="inline-end" aria-hidden="true" />
-                  </button>
+                  <ContactButtons
+                    message={packMessage(creditPacks[i].credits, creditPacks[i].price)}
+                    primary={popular ? 'whatsapp' : 'none'}
+                  />
                 </div>
               </li>
             )
@@ -225,14 +220,7 @@ export function Pricing() {
                 </li>
               ))}
             </ul>
-            <button
-              type="button"
-              onClick={() => openEnquiry({ pack: 'custom', mode: 'sales' })}
-              className={cn(buttonVariants({ variant: 'outline' }), 'relative mt-auto h-10 w-full px-4')}
-            >
-              {p.volumeCta}
-              <ArrowRight data-icon="inline-end" aria-hidden="true" />
-            </button>
+            <ContactButtons message={VOLUME_MESSAGE} primary="none" className="relative mt-auto" />
           </div>
         </div>
 

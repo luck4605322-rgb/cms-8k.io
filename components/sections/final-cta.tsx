@@ -1,14 +1,10 @@
 'use client'
 
-import { ArrowRight } from 'lucide-react'
-import { buttonVariants } from '@/components/ui/button'
-import { cn } from '@/lib/utils'
-import { useEnquiry } from '../enquiry/enquiry-provider'
+import { ContactButtons } from '../contact/contact-buttons'
 import { useLocale } from '../locale-provider'
 
 export function FinalCta() {
   const { t } = useLocale()
-  const { openEnquiry } = useEnquiry()
 
   return (
     <section id="signup" aria-labelledby="cta-title" className="scroll-mt-20 border-b border-border">
@@ -24,22 +20,8 @@ export function FinalCta() {
             </h2>
             <p className="text-muted-foreground">{t.cta.body}</p>
           </div>
-          <div id="contact" className="relative flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-            <button
-              type="button"
-              onClick={() => openEnquiry({ pack: 0, mode: 'account' })}
-              className={cn(buttonVariants(), 'h-11 px-5')}
-            >
-              {t.cta.primary}
-              <ArrowRight data-icon="inline-end" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={() => openEnquiry({ mode: 'sales' })}
-              className={cn(buttonVariants({ variant: 'outline' }), 'h-11 px-5')}
-            >
-              {t.cta.secondary}
-            </button>
+          <div id="contact" className="relative w-full sm:w-auto">
+            <ContactButtons className="sm:min-w-80" buttonClassName="h-11 px-5" />
           </div>
         </div>
       </div>
