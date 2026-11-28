@@ -94,7 +94,7 @@ const extrasEn = {
   },
   footerPlus: {
     resources: 'Resources',
-    resourceLinks: ['Line formats', 'Console', 'Permissions', 'Volume desk'],
+    resourceLinks: ['Line formats', 'Console', 'Permissions', 'Volume desk', 'Payment & billing'],
     deskTitle: 'Partner desk',
     deskBody: 'Account opening, volume quotes and panel migrations.',
     deskCta: 'Contact sales',
@@ -207,7 +207,7 @@ const extrasDe: Extras = {
   },
   footerPlus: {
     resources: 'Ressourcen',
-    resourceLinks: ['Line-Formate', 'Konsole', 'Berechtigungen', 'Volumen-Desk'],
+    resourceLinks: ['Line-Formate', 'Konsole', 'Berechtigungen', 'Volumen-Desk', 'Zahlung & Abrechnung'],
     deskTitle: 'Partner-Desk',
     deskBody: 'Kontoeröffnung, Volumenangebote und Panel-Migrationen.',
     deskCta: 'Vertrieb kontaktieren',
@@ -312,7 +312,7 @@ const extrasFr: Extras = {
   },
   footerPlus: {
     resources: 'Ressources',
-    resourceLinks: ['Formats de ligne', 'Console', 'Droits', 'Service volumes'],
+    resourceLinks: ['Formats de ligne', 'Console', 'Droits', 'Service volumes', 'Paiement & facturation'],
     deskTitle: 'Service partenaires',
     deskBody: 'Ouverture de compte, devis volume et migrations de panel.',
     deskCta: 'Contacter les ventes',
@@ -417,7 +417,7 @@ const extrasEs: Extras = {
   },
   footerPlus: {
     resources: 'Recursos',
-    resourceLinks: ['Formatos de línea', 'Consola', 'Permisos', 'Mesa de volumen'],
+    resourceLinks: ['Formatos de línea', 'Consola', 'Permisos', 'Mesa de volumen', 'Pago y facturación'],
     deskTitle: 'Atención a partners',
     deskBody: 'Apertura de cuentas, ofertas por volumen y migraciones de panel.',
     deskCta: 'Contactar con ventas',
@@ -522,7 +522,7 @@ const extrasIt: Extras = {
   },
   footerPlus: {
     resources: 'Risorse',
-    resourceLinks: ['Formati di linea', 'Console', 'Permessi', 'Desk volumi'],
+    resourceLinks: ['Formati di linea', 'Console', 'Permessi', 'Desk volumi', 'Pagamento e fatturazione'],
     deskTitle: 'Desk partner',
     deskBody: 'Apertura account, preventivi volumi e migrazioni di pannello.',
     deskCta: 'Contatta le vendite',

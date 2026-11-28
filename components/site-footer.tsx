@@ -8,7 +8,7 @@ import { useEnquiry } from './enquiry/enquiry-provider'
 import { useLocale } from './locale-provider'
 
 const productHrefs = ['#platform', '#credits', '#subsellers', '#faq']
-const resourceHrefs = ['#formats', '#console', '#permissions', '#volume']
+const resourceHrefs = ['#formats', '#console', '#permissions', '#volume', '#billing']
 const companyHrefs = ['#about', '#contact', '#terms', '#privacy']
 
 export function SiteFooter() {
