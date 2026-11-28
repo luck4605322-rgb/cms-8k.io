@@ -1,8 +1,8 @@
 import { NextResponse, type NextRequest } from 'next/server'
 
-// The root path serves the English page so `/` stays reachable; its canonical points to /en.
+// A single permanent redirect keeps `/` reachable without serving duplicate English content.
 export function proxy(request: NextRequest) {
-  return NextResponse.rewrite(new URL('/en', request.url))
+  return NextResponse.redirect(new URL('/en', request.url), 308)
 }
 
 export const config = {

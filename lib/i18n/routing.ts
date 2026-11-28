@@ -13,6 +13,6 @@ export const ogLocales: Record<Locale, string> = {
 export function localeAlternates(): Record<string, string> {
   return {
     ...Object.fromEntries(locales.map((l) => [l.code, `/${l.code}`])),
-    'x-default': '/',
+    'x-default': `/${defaultLocale}`,
   }
 }
