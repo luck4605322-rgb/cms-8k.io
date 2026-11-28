@@ -55,6 +55,19 @@ export function SiteBackground() {
     const draw = (time: number) => {
       ctx.clearRect(0, 0, width, height)
 
+      const span = Math.max(width, height)
+      for (let k = 0; k < 2; k++) {
+        const t = time / 26000 + k * Math.PI
+        const gx = width * (0.5 + Math.cos(t) * 0.32)
+        const gy = height * (0.5 + Math.sin(t * 0.8) * 0.28)
+        const radius = span * 0.38
+        const flow = ctx.createRadialGradient(gx, gy, 0, gx, gy, radius)
+        flow.addColorStop(0, 'rgba(226, 184, 110, 0.07)')
+        flow.addColorStop(1, 'rgba(226, 184, 110, 0)')
+        ctx.fillStyle = flow
+        ctx.fillRect(gx - radius, gy - radius, radius * 2, radius * 2)
+      }
+
       for (let i = 0; i < nodes.length; i++) {
         const a = nodes[i]
         for (let j = i + 1; j < nodes.length; j++) {
