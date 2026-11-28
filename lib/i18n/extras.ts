@@ -98,7 +98,7 @@ const extrasEn = {
     deskTitle: 'Partner desk',
     deskBody: 'Account opening, volume quotes and panel migrations.',
     deskCta: 'Contact sales',
-    hours: 'Mon – Fri, 09:00 – 18:00 CET',
+    hours: '24/7 support',
     badges: ['EU-hosted', '5 languages', 'USD billing'],
   },
 }
@@ -211,7 +211,7 @@ const extrasDe: Extras = {
     deskTitle: 'Partner-Desk',
     deskBody: 'Kontoeröffnung, Volumenangebote und Panel-Migrationen.',
     deskCta: 'Vertrieb kontaktieren',
-    hours: 'Mo – Fr, 09:00 – 18:00 MEZ',
+    hours: 'Support rund um die Uhr (24/7)',
     badges: ['EU-Hosting', '5 Sprachen', 'Abrechnung in USD'],
   },
 }
@@ -316,7 +316,7 @@ const extrasFr: Extras = {
     deskTitle: 'Service partenaires',
     deskBody: 'Ouverture de compte, devis volume et migrations de panel.',
     deskCta: 'Contacter les ventes',
-    hours: 'Lun – Ven, 09:00 – 18:00 CET',
+    hours: 'Support 24h/24, 7j/7',
     badges: ['Hébergé dans l’UE', '5 langues', 'Facturation en USD'],
   },
 }
@@ -421,7 +421,7 @@ const extrasEs: Extras = {
     deskTitle: 'Atención a partners',
     deskBody: 'Apertura de cuentas, ofertas por volumen y migraciones de panel.',
     deskCta: 'Contactar con ventas',
-    hours: 'Lun – Vie, 09:00 – 18:00 CET',
+    hours: 'Soporte 24/7',
     badges: ['Alojado en la UE', '5 idiomas', 'Facturación en USD'],
   },
 }
@@ -526,7 +526,7 @@ const extrasIt: Extras = {
     deskTitle: 'Desk partner',
     deskBody: 'Apertura account, preventivi volumi e migrazioni di pannello.',
     deskCta: 'Contatta le vendite',
-    hours: 'Lun – Ven, 09:00 – 18:00 CET',
+    hours: 'Assistenza 24/7',
     badges: ['Hosting UE', '5 lingue', 'Fatturazione in USD'],
   },
 }
