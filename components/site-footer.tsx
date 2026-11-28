@@ -22,7 +22,7 @@ export function SiteFooter() {
   ]
 
   return (
-    <footer className="bg-background">
+    <footer className="bg-background/80 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_0.8fr_1.3fr]">
           <div className="flex flex-col gap-4">

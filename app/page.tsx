@@ -8,6 +8,7 @@ import { Platform } from '@/components/sections/platform'
 import { Players } from '@/components/sections/players'
 import { EnquiryProvider } from '@/components/enquiry/enquiry-provider'
 import { Pricing } from '@/components/sections/pricing'
+import { SiteBackground } from '@/components/site-background'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { StructuredData } from '@/components/structured-data'
@@ -17,6 +18,7 @@ export default function Page() {
     <LocaleProvider>
       <EnquiryProvider>
       <StructuredData />
+      <SiteBackground />
       <SiteHeader />
       <main>
         <Hero />
