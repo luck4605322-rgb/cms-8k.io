@@ -1,7 +1,7 @@
 import { creditPacks } from '@/lib/i18n'
 import { en } from '@/lib/i18n/en'
 
-const SITE_URL = 'https://linemesh.io'
+import { SALES_EMAIL, SITE_URL } from '@/lib/site-config'
 
 export function StructuredData() {
   const graph = {
@@ -15,6 +15,12 @@ export function StructuredData() {
         logo: `${SITE_URL}/icon.svg`,
         slogan: 'Every line, perfectly meshed.',
         areaServed: ['EU', 'Worldwide'],
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'sales',
+          email: SALES_EMAIL,
+          availableLanguage: ['en', 'de', 'fr', 'es', 'it'],
+        },
       },
       {
         '@type': 'WebSite',

@@ -2,6 +2,7 @@
 
 import { ArrowRight, Clock } from 'lucide-react'
 import { LinemeshLogo } from '@/components/brand/logo'
+import { SITE_DOMAIN, SITE_URL } from '@/lib/site-config'
 import { buttonVariants } from '@/components/ui/button'
 import { siteLinks } from '@/lib/site-links'
 import { cn } from '@/lib/utils'
@@ -106,7 +107,11 @@ export function SiteFooter() {
               </ul>
             </nav>
             <p className="shrink-0">
-              {'© 2026 Linemesh. '}
+              {'© 2026 Linemesh · '}
+              <a href={SITE_URL} className="font-mono text-foreground/80 hover:text-foreground">
+                {SITE_DOMAIN}
+              </a>
+              {'. '}
               {t.footer.rights}
             </p>
           </div>

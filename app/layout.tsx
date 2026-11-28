@@ -1,13 +1,14 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
+import { SITE_NAME, SITE_URL } from '@/lib/site-config'
 import './globals.css'
 
 const geistSans = Geist({ subsets: ['latin', 'latin-ext'], variable: '--font-geist-sans' })
 const geistMono = Geist_Mono({ subsets: ['latin', 'latin-ext'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://linemesh.io'),
+  metadataBase: new URL(SITE_URL),
   title: 'Linemesh — IPTV Wholesale Credits & Reseller Panel',
   description:
     'IPTV wholesale platform with a shared credit pool, bulk credits and subseller hierarchy. Multi-line management for M3U playlist, Xtream Codes API, MAG provisioning and Enigma2 bouquet lines.',
@@ -45,8 +46,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Linemesh — Every line, perfectly meshed.',
     description: 'Wholesale credit pool, multi-line management and subseller hierarchies in one console.',
-    siteName: 'Linemesh',
+    url: '/',
+    siteName: SITE_NAME,
     type: 'website',
+    locale: 'en_US',
+    alternateLocale: ['de_DE', 'fr_FR', 'es_ES', 'it_IT'],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Linemesh — Every line, perfectly meshed.',
+    description: 'Wholesale credit pool, multi-line management and subseller hierarchies in one console.',
   },
   icons: {
     icon: [

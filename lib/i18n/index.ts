@@ -31,6 +31,6 @@ export const creditPacks = [
   { credits: 360, price: 670 },
 ] as const
 
-export const SALES_EMAIL = process.env.NEXT_PUBLIC_SALES_EMAIL?.trim() ?? ''
+export { SALES_EMAIL } from '@/lib/site-config'
 
 export { fill } from './extras'
