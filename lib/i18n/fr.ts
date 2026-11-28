@@ -131,6 +131,14 @@ export const fr: Dictionary = {
     title: 'Questions fréquentes',
     items: [
       {
+        q: "Quels lecteurs IPTV mes clients peuvent-ils utiliser ?",
+        a: "Tout lecteur acceptant une playlist M3U ou des identifiants Xtream Codes API, dont VLC, IPTV Smarters, TiviMate, IBO Player, Hot Player, IPTVnator, MyIPTV Player, XCIPTV, GSE Smart IPTV et Perfect Player. Le provisionnement MAG et les exports de bouquets Enigma2 couvrent les décodeurs.",
+      },
+      {
+        q: "Comment fonctionne le renouvellement des lignes ?",
+        a: "Renouvelez une ligne ou plusieurs à la fois depuis la gestion multi-lignes. Les crédits sont débités de votre pool au moment du renouvellement ; la ligne conserve ses identifiants et ses bouquets.",
+      },
+      {
         q: 'Qu’est-ce qu’un crédit ?',
         a: 'Un crédit est l’unité utilisée pour créer ou prolonger des lignes. Un crédit correspond généralement à une ligne pendant un mois ; les lignes multi-mois consomment au prorata.',
       },

@@ -129,6 +129,14 @@ export const en = {
     title: 'Frequently asked questions',
     items: [
       {
+        q: "Which IPTV players can my customers use?",
+        a: "Any player that accepts an M3U playlist or Xtream Codes API login, including VLC, IPTV Smarters, TiviMate, IBO Player, Hot Player, IPTVnator, MyIPTV Player, XCIPTV, GSE Smart IPTV and Perfect Player. MAG provisioning and Enigma2 bouquet exports cover set-top boxes.",
+      },
+      {
+        q: "How does line renewal work?",
+        a: "Renew one line or run bulk renewals from multi-line management. Credits are deducted from your credit pool at the moment of renewal, and the line keeps its credentials and bouquets.",
+      },
+      {
         q: 'What is a credit?',
         a: 'A credit is the unit used to create or extend lines. One credit typically equals one line for one month; multi-month lines consume proportionally.',
       },

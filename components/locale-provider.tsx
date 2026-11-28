@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { dictionaries, locales, type Dictionary, type Locale } from '@/lib/i18n'
+import { pageMeta } from '@/lib/i18n/meta'
 
 type LocaleContextValue = {
   locale: Locale
@@ -18,6 +19,9 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
   // Keep the document language in sync for screen readers and hyphenation
   useEffect(() => {
     document.documentElement.lang = locale
+    const meta = pageMeta[locale]
+    document.title = meta.title
+    document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description)
   }, [locale])
 
   const value = useMemo<LocaleContextValue>(

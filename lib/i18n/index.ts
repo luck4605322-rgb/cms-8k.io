@@ -1,6 +1,7 @@
 import { de } from './de'
-import { en, type Dictionary } from './en'
+import { en, type Dictionary as BaseDictionary } from './en'
 import { es } from './es'
+import { extras, type Extras } from './extras'
 import { fr } from './fr'
 import { it } from './it'
 
@@ -14,7 +15,15 @@ export const locales = [
 
 export type Locale = (typeof locales)[number]['code']
 
-export const dictionaries: Record<Locale, Dictionary> = { en, de, fr, es, it }
+export type Dictionary = BaseDictionary & Extras
+
+export const dictionaries: Record<Locale, Dictionary> = {
+  en: { ...en, ...extras.en },
+  de: { ...de, ...extras.de },
+  fr: { ...fr, ...extras.fr },
+  es: { ...es, ...extras.es },
+  it: { ...it, ...extras.it },
+}
 
 export const creditPacks = [
   { credits: 120, price: 230 },
@@ -22,4 +31,6 @@ export const creditPacks = [
   { credits: 360, price: 670 },
 ] as const
 
-export type { Dictionary }
+export const SALES_EMAIL = 'sales@linemesh.io'
+
+export { fill } from './extras'

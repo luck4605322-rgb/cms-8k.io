@@ -131,6 +131,14 @@ export const de: Dictionary = {
     title: 'Häufig gestellte Fragen',
     items: [
       {
+        q: "Welche IPTV-Player können meine Kunden nutzen?",
+        a: "Jeder Player, der eine M3U-Playlist oder einen Xtream-Codes-API-Login akzeptiert, darunter VLC, IPTV Smarters, TiviMate, IBO Player, Hot Player, IPTVnator, MyIPTV Player, XCIPTV, GSE Smart IPTV und Perfect Player. MAG-Provisionierung und Enigma2-Bouquet-Exporte decken Set-Top-Boxen ab.",
+      },
+      {
+        q: "Wie funktioniert die Line-Verlängerung?",
+        a: "Verlängern Sie einzelne Lines oder mehrere gleichzeitig in der Multi-Line-Verwaltung. Credits werden bei der Verlängerung aus Ihrem Credit-Pool abgebucht; Zugangsdaten und Bouquets bleiben erhalten.",
+      },
+      {
         q: 'Was ist ein Credit?',
         a: 'Ein Credit ist die Einheit zum Anlegen oder Verlängern von Lines. Ein Credit entspricht in der Regel einer Line für einen Monat; mehrmonatige Lines verbrauchen anteilig.',
       },
