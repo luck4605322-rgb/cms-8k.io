@@ -1,4 +1,5 @@
 import { LocaleProvider } from '@/components/locale-provider'
+import { Billing } from '@/components/sections/billing'
 import { ConsoleShowcase } from '@/components/sections/console-showcase'
 import { Faq } from '@/components/sections/faq'
 import { FinalCta } from '@/components/sections/final-cta'
@@ -27,6 +28,7 @@ export default function Page() {
         <Hierarchy />
         <Players />
         <Pricing />
+        <Billing />
         <Faq />
         <FinalCta />
       </main>
