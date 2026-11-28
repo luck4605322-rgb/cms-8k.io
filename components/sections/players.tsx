@@ -23,35 +23,35 @@ const copy = {
     title: 'Works with the players your customers already use',
     subtitle:
       'Every line exports as an M3U playlist or Xtream Codes API login, so it can be added to common IPTV players without extra setup.',
-    note: 'Player apps are third-party software and are not provided by Linemesh.',
+    note: 'Player apps are third-party software and are not provided by Strong 8k.',
   },
   de: {
     eyebrow: 'Player-Kompatibilität',
     title: 'Funktioniert mit den Playern Ihrer Kunden',
     subtitle:
       'Jede Line wird als M3U-Playlist oder Xtream-Codes-API-Login ausgegeben und lässt sich ohne zusätzliche Einrichtung in gängige IPTV-Player einfügen.',
-    note: 'Player-Apps sind Software von Drittanbietern und werden nicht von Linemesh bereitgestellt.',
+    note: 'Player-Apps sind Software von Drittanbietern und werden nicht von Strong 8k bereitgestellt.',
   },
   fr: {
     eyebrow: 'Compatibilité lecteurs',
     title: 'Compatible avec les lecteurs déjà utilisés par vos clients',
     subtitle:
       'Chaque ligne s’exporte en playlist M3U ou en identifiants Xtream Codes API, et s’ajoute aux lecteurs IPTV courants sans configuration supplémentaire.',
-    note: 'Les applications de lecture sont des logiciels tiers non fournis par Linemesh.',
+    note: 'Les applications de lecture sont des logiciels tiers non fournis par Strong 8k.',
   },
   es: {
     eyebrow: 'Compatibilidad de reproductores',
     title: 'Compatible con los reproductores que ya usan tus clientes',
     subtitle:
       'Cada línea se exporta como lista M3U o acceso Xtream Codes API, y se añade a los reproductores IPTV habituales sin configuración extra.',
-    note: 'Las apps de reproducción son software de terceros y no las proporciona Linemesh.',
+    note: 'Las apps de reproducción son software de terceros y no las proporciona Strong 8k.',
   },
   it: {
     eyebrow: 'Compatibilità player',
     title: 'Compatibile con i player già usati dai tuoi clienti',
     subtitle:
       'Ogni linea si esporta come playlist M3U o accesso Xtream Codes API e si aggiunge ai player IPTV più comuni senza configurazioni extra.',
-    note: 'Le app di riproduzione sono software di terze parti e non sono fornite da Linemesh.',
+    note: 'Le app di riproduzione sono software di terze parti e non sono fornite da Strong 8k.',
   },
 } as const
 

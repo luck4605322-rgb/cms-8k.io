@@ -10,7 +10,7 @@ export function StructuredData() {
       {
         '@type': 'Organization',
         '@id': `${SITE_URL}/#organization`,
-        name: 'Linemesh',
+        name: 'Strong 8k',
         url: SITE_URL,
         logo: `${SITE_URL}/icon.svg`,
         slogan: 'Every line, perfectly meshed.',
@@ -26,13 +26,13 @@ export function StructuredData() {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: 'Linemesh',
+        name: 'Strong 8k',
         publisher: { '@id': `${SITE_URL}/#organization` },
         inLanguage: ['en', 'de', 'fr', 'es', 'it'],
       },
       {
         '@type': 'Product',
-        name: 'Linemesh Credit Packs',
+        name: 'Strong 8k Credit Packs',
         description: en.pricing.subtitle,
         brand: { '@id': `${SITE_URL}/#organization` },
         offers: creditPacks.map((pack, i) => ({

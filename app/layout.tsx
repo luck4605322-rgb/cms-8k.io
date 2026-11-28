@@ -9,11 +9,11 @@ const geistMono = Geist_Mono({ subsets: ['latin', 'latin-ext'], variable: '--fon
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Linemesh — IPTV Wholesale Credits & Reseller Panel',
+  title: 'Strong 8k — IPTV Wholesale Credits & Reseller Panel',
   description:
     'IPTV wholesale platform with a shared credit pool, bulk credits and subseller hierarchy. Multi-line management for M3U playlist, Xtream Codes API, MAG provisioning and Enigma2 bouquet lines.',
   generator: 'v0.app',
-  applicationName: 'Linemesh',
+  applicationName: 'Strong 8k',
   keywords: [
     'IPTV wholesale',
     'wholesale IPTV credits',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     languages: { en: '/', de: '/', fr: '/', es: '/', it: '/' },
   },
   openGraph: {
-    title: 'Linemesh — Every line, perfectly meshed.',
+    title: 'Strong 8k — Every line, perfectly meshed.',
     description: 'Wholesale credit pool, multi-line management and subseller hierarchies in one console.',
     url: '/',
     siteName: SITE_NAME,
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'Linemesh — Every line, perfectly meshed.',
+    title: 'Strong 8k — Every line, perfectly meshed.',
     description: 'Wholesale credit pool, multi-line management and subseller hierarchies in one console.',
   },
   icons: {

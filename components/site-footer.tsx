@@ -107,7 +107,7 @@ export function SiteFooter() {
               </ul>
             </nav>
             <p className="shrink-0">
-              {'© 2026 Linemesh · '}
+              {'© 2026 Strong 8k · '}
               <a href={SITE_URL} className="font-mono text-foreground/80 hover:text-foreground">
                 {SITE_DOMAIN}
               </a>

@@ -15,7 +15,7 @@ export const it: Dictionary = {
     eyebrow: 'Piattaforma di distribuzione IPTV all’ingrosso',
     title: 'Un unico pool di crediti. Ogni linea sotto controllo.',
     subtitle:
-      'Linemesh offre a distributori e rivenditori un’unica console per l’assegnazione dei crediti, la gestione delle linee in tutti i formati e la struttura dei subrivenditori, pensata per operazioni europee e internazionali.',
+      'Strong 8k offre a distributori e rivenditori un’unica console per l’assegnazione dei crediti, la gestione delle linee in tutti i formati e la struttura dei subrivenditori, pensata per operazioni europee e internazionali.',
     primary: 'Apri un account rivenditore',
     secondary: 'Vedi i pacchetti crediti',
     trust: ['Infrastruttura ospitata nell’UE', 'Nessun canone mensile del pannello', 'I crediti non utilizzati non scadono'],
@@ -58,7 +58,7 @@ export const it: Dictionary = {
   formats: {
     eyebrow: 'Formati di linea',
     title: 'Ogni formato di erogazione da un unico modulo',
-    subtitle: 'Genera le credenziali una volta; Linemesh fornisce il formato giusto per ogni dispositivo.',
+    subtitle: 'Genera le credenziali una volta; Strong 8k fornisce il formato giusto per ogni dispositivo.',
     items: [
       'URL della playlist per lettori multimediali e app Smart TV.',
       'Credenziali Xtream Codes API per app compatibili.',
@@ -164,12 +164,12 @@ export const it: Dictionary = {
       },
       {
         q: 'Chi è responsabile dei contenuti?',
-        a: 'Linemesh fornisce strumenti di distribuzione e gestione. Ogni partner deve garantire che i contenuti distribuiti siano regolarmente licenziati nei propri mercati.',
+        a: 'Strong 8k fornisce strumenti di distribuzione e gestione. Ogni partner deve garantire che i contenuti distribuiti siano regolarmente licenziati nei propri mercati.',
       },
     ],
   },
   cta: {
-    title: 'Pronto a gestire la tua rete con Linemesh?',
+    title: 'Pronto a gestire la tua rete con Strong 8k?',
     body: 'Apri un account rivenditore in pochi minuti e inizia con 120 crediti.',
     primary: 'Apri un account rivenditore',
     secondary: 'Contatta le vendite',
@@ -181,7 +181,7 @@ export const it: Dictionary = {
     productLinks: ['Piattaforma', 'Pacchetti crediti', 'Subrivenditori', 'FAQ'],
     companyLinks: ['Chi siamo', 'Contatti', 'Termini', 'Privacy'],
     compliance:
-      'Linemesh è una piattaforma di gestione e distribuzione. I partner sono responsabili delle licenze dei contenuti che distribuiscono.',
+      'Strong 8k è una piattaforma di gestione e distribuzione. I partner sono responsabili delle licenze dei contenuti che distribuiscono.',
     rights: 'Tutti i diritti riservati.',
   },
 }

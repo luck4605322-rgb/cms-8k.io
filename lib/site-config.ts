@@ -12,5 +12,5 @@ function normalizeUrl(value: string | undefined) {
 
 export const SITE_URL = normalizeUrl(process.env.NEXT_PUBLIC_SITE_URL)
 export const SITE_DOMAIN = new URL(SITE_URL).hostname
-export const SITE_NAME = 'Linemesh'
+export const SITE_NAME = 'Strong 8k'
 export const SALES_EMAIL = process.env.NEXT_PUBLIC_SALES_EMAIL?.trim() || `sales@${SITE_DOMAIN}`

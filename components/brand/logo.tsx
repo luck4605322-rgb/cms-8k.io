@@ -30,7 +30,7 @@ export function LinemeshLogo({ className }: { className?: string }) {
     <span className={cn('inline-flex items-center gap-2.5', className)}>
       <LinemeshMark />
       <span className="text-lg font-semibold tracking-tight whitespace-nowrap text-foreground">
-        Line<span className="text-primary">mesh</span>
+        Strong <span className="text-primary">8k</span>
       </span>
     </span>
   )

@@ -23,7 +23,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4 sm:px-6">
-        <a href="#top" className="shrink-0" aria-label="Linemesh">
+        <a href="#top" className="shrink-0" aria-label="Strong 8k">
           <LinemeshLogo />
         </a>
 

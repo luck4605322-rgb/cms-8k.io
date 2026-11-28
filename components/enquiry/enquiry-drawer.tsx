@@ -99,7 +99,7 @@ export function EnquiryDrawer({
         <Dialog.Popup className="fixed inset-y-0 right-0 z-[61] flex w-full max-w-lg flex-col border-l border-border bg-card shadow-2xl shadow-black/60 outline-none transition-transform duration-300 ease-out data-[ending-style]:translate-x-full data-[starting-style]:translate-x-full">
           <div className="flex items-start justify-between gap-4 border-b border-border px-5 py-5 sm:px-6">
             <div className="flex min-w-0 flex-col gap-1.5">
-              <p className="font-mono text-[11px] font-medium tracking-widest text-primary uppercase">Linemesh</p>
+              <p className="font-mono text-[11px] font-medium tracking-widest text-primary uppercase">Strong 8k</p>
               <Dialog.Title className="text-lg font-semibold tracking-tight text-balance">
                 {mode === 'sales' ? e.titleSales : e.titleAccount}
               </Dialog.Title>

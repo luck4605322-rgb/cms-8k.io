@@ -13,7 +13,7 @@ export const en = {
     eyebrow: 'Wholesale IPTV distribution platform',
     title: 'One credit pool. Every line, under control.',
     subtitle:
-      'Linemesh gives distributors and resellers a single console for credit allocation, multi-format line management and subseller hierarchies — built for European and international operations.',
+      'Strong 8k gives distributors and resellers a single console for credit allocation, multi-format line management and subseller hierarchies — built for European and international operations.',
     primary: 'Open a reseller account',
     secondary: 'View credit packs',
     trust: ['EU-hosted infrastructure', 'No monthly panel fee', 'Unused credits never expire'],
@@ -56,7 +56,7 @@ export const en = {
   formats: {
     eyebrow: 'Line formats',
     title: 'Every delivery format from one form',
-    subtitle: 'Generate credentials once; Linemesh issues the right output for each device.',
+    subtitle: 'Generate credentials once; Strong 8k issues the right output for each device.',
     items: [
       'Playlist URL for media players and smart TV apps.',
       'Xtream Codes API credentials for compatible apps.',
@@ -162,12 +162,12 @@ export const en = {
       },
       {
         q: 'Who is responsible for content?',
-        a: 'Linemesh provides distribution and management tooling. Each partner must ensure that the content they distribute is properly licensed in their markets.',
+        a: 'Strong 8k provides distribution and management tooling. Each partner must ensure that the content they distribute is properly licensed in their markets.',
       },
     ],
   },
   cta: {
-    title: 'Ready to run your network on Linemesh?',
+    title: 'Ready to run your network on Strong 8k?',
     body: 'Open a reseller account in minutes and start with 120 credits.',
     primary: 'Open a reseller account',
     secondary: 'Contact sales',
@@ -179,7 +179,7 @@ export const en = {
     productLinks: ['Platform', 'Credit packs', 'Subsellers', 'FAQ'],
     companyLinks: ['About', 'Contact', 'Terms', 'Privacy'],
     compliance:
-      'Linemesh is a management and distribution platform. Partners are responsible for licensing the content they distribute.',
+      'Strong 8k is a management and distribution platform. Partners are responsible for licensing the content they distribute.',
     rights: 'All rights reserved.',
   },
 }
