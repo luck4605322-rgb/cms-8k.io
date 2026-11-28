@@ -12,7 +12,7 @@ export function StructuredData() {
         '@id': `${SITE_URL}/#organization`,
         name: 'Strong 8k',
         url: SITE_URL,
-        logo: `${SITE_URL}/icon.svg`,
+        logo: `${SITE_URL}/icon.png`,
         slogan: 'Every line, perfectly meshed.',
         areaServed: ['EU', 'Worldwide'],
         contactPoint: {
