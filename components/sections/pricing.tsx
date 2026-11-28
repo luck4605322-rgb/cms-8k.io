@@ -8,6 +8,23 @@ import { useEnquiry } from '../enquiry/enquiry-provider'
 import { useLocale } from '../locale-provider'
 import { SectionHeading } from './section-heading'
 
+function StatusIcon({ included, label }: { included: boolean; label: string }) {
+  return (
+    <span className="inline-flex items-center justify-center">
+      {included ? (
+        <span className="flex size-5 items-center justify-center rounded-full bg-primary text-primary-foreground">
+          <Check className="size-3" strokeWidth={3} aria-hidden="true" />
+        </span>
+      ) : (
+        <span className="flex size-5 items-center justify-center rounded-full border border-border text-muted-foreground">
+          <Minus className="size-3" aria-hidden="true" />
+        </span>
+      )}
+      {label && <span className="sr-only">{label}</span>}
+    </span>
+  )
+}
+
 const POPULAR_INDEX = 1
 const BEST_UNIT_INDEX = 2
 
@@ -20,8 +37,8 @@ export function Pricing() {
   const p = t.pricingPlus
   const base = creditPacks[0]
 
-  const yes = <Check className="mx-auto size-4 text-primary" aria-label="✓" />
-  const no = <Minus className="mx-auto size-4 text-muted-foreground/60" aria-label="—" />
+  const yes = <StatusIcon included label={p.included} />
+  const no = <StatusIcon included={false} label={p.notIncluded} />
   const compareRows: { label: string; values: React.ReactNode[] }[] = [
     { label: p.rows[0], values: creditPacks.map((pack) => count.format(pack.credits)) },
     { label: p.rows[1], values: creditPacks.map((pack) => money.format(pack.price)) },
@@ -124,12 +141,24 @@ export function Pricing() {
 
         <div className="grid gap-4 lg:grid-cols-[1.6fr_1fr]">
           <div className="overflow-hidden rounded-xl border border-border bg-card">
-            <h3 className="border-b border-border px-5 py-4 text-base font-semibold sm:px-6">{p.compareTitle}</h3>
+            <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-border px-5 py-4 sm:px-6">
+              <h3 className="text-base font-semibold">{p.compareTitle}</h3>
+              <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-muted-foreground" aria-hidden="true">
+                <li className="flex items-center gap-1.5 whitespace-nowrap">
+                  <StatusIcon included label="" />
+                  {p.included}
+                </li>
+                <li className="flex items-center gap-1.5 whitespace-nowrap">
+                  <StatusIcon included={false} label="" />
+                  {p.notIncluded}
+                </li>
+              </ul>
+            </div>
             <table className="w-full table-fixed text-sm">
               <caption className="sr-only">{p.compareTitle}</caption>
               <thead>
                 <tr className="border-b border-border bg-background/40 text-xs text-muted-foreground">
-                  <th scope="col" className="w-[34%] px-5 py-2.5 text-left font-normal sm:px-6">
+                  <th scope="col" className="w-[40%] px-4 py-2.5 text-left font-normal sm:w-[34%] sm:px-6">
                     {p.feature}
                   </th>
                   {t.pricing.tiers.map((tier, i) => (
@@ -137,11 +166,14 @@ export function Pricing() {
                       key={tier.name}
                       scope="col"
                       className={cn(
-                        'truncate px-1 py-2.5 text-center font-medium',
+                        'px-1 py-2.5 text-center font-medium',
                         i === POPULAR_INDEX ? 'text-primary' : 'text-foreground',
                       )}
                     >
-                      {tier.name}
+                      <span className="font-mono sm:hidden" aria-hidden="true">
+                        {count.format(creditPacks[i].credits)}
+                      </span>
+                      <span className="sr-only sm:not-sr-only">{tier.name}</span>
                     </th>
                   ))}
                 </tr>
@@ -149,7 +181,10 @@ export function Pricing() {
               <tbody>
                 {compareRows.map((row) => (
                   <tr key={row.label} className="border-b border-border last:border-b-0">
-                    <th scope="row" className="truncate px-5 py-2.5 text-left font-normal text-muted-foreground sm:px-6">
+                    <th
+                      scope="row"
+                      className="px-4 py-2.5 text-left text-xs leading-snug font-normal break-words hyphens-auto text-muted-foreground sm:px-6 sm:text-sm"
+                    >
                       {row.label}
                     </th>
                     {row.values.map((value, i) => (

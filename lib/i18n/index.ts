@@ -31,6 +31,6 @@ export const creditPacks = [
   { credits: 360, price: 670 },
 ] as const
 
-export const SALES_EMAIL = 'sales@linemesh.io'
+export const SALES_EMAIL = process.env.NEXT_PUBLIC_SALES_EMAIL?.trim() ?? ''
 
 export { fill } from './extras'

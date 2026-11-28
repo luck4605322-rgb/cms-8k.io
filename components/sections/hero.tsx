@@ -12,7 +12,7 @@ export function Hero() {
 
   const stats = [
     { value: '4', label: t.stats[0] },
-    { value: '3', label: t.stats[1] },
+    { value: '4', label: t.stats[1], hint: 'L0–L3' },
     { value: `${nf.format(99.9)}%`, label: t.stats[2] },
     { value: '5', label: t.stats[3] },
   ]
@@ -74,7 +74,12 @@ export function Hero() {
           {stats.map((stat) => (
             <div key={stat.label} className="flex flex-col gap-1 bg-background px-5 py-5">
               <dt className="order-2 text-sm text-muted-foreground">{stat.label}</dt>
-              <dd className="order-1 font-mono text-2xl font-semibold">{stat.value}</dd>
+              <dd className="order-1 flex items-baseline gap-2 font-mono text-2xl font-semibold">
+                {stat.value}
+                {'hint' in stat && stat.hint && (
+                  <span className="text-xs font-medium whitespace-nowrap text-primary">{stat.hint}</span>
+                )}
+              </dd>
             </div>
           ))}
         </dl>

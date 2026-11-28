@@ -267,7 +267,11 @@ export function EnquiryDrawer({
                   {e.submit}
                   <ArrowRight data-icon="inline-end" aria-hidden="true" />
                 </button>
-                <p className="text-xs leading-relaxed text-muted-foreground">{e.note}</p>
+                {SALES_EMAIL && (
+                  <p className="text-xs leading-relaxed break-words text-muted-foreground">
+                    {e.note.replace('{email}', SALES_EMAIL)}
+                  </p>
+                )}
               </div>
             </form>
           )}
