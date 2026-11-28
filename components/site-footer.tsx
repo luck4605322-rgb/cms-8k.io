@@ -3,13 +3,14 @@
 import { ArrowRight, Clock } from 'lucide-react'
 import { LinemeshLogo } from '@/components/brand/logo'
 import { buttonVariants } from '@/components/ui/button'
+import { siteLinks } from '@/lib/site-links'
 import { cn } from '@/lib/utils'
 import { useEnquiry } from './enquiry/enquiry-provider'
 import { useLocale } from './locale-provider'
 
 const productHrefs = ['#platform', '#credits', '#subsellers', '#faq']
 const resourceHrefs = ['#formats', '#console', '#permissions', '#volume', '#billing']
-const companyHrefs = ['#about', '#contact', '#terms', '#privacy']
+const companyHrefs = ['#platform', '', siteLinks.terms, siteLinks.privacy]
 
 export function SiteFooter() {
   const { t } = useLocale()
@@ -82,13 +83,26 @@ export function SiteFooter() {
           <div className="flex flex-col gap-3 lg:items-end">
             <nav aria-label={t.footer.company}>
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
-                {t.footer.companyLinks.map((label, i) => (
-                  <li key={label}>
-                    <a href={companyHrefs[i]} className="whitespace-nowrap transition-colors hover:text-foreground">
-                      {label}
-                    </a>
-                  </li>
-                ))}
+                {t.footer.companyLinks.map((label, i) => {
+                  const linkClass = 'whitespace-nowrap transition-colors hover:text-foreground'
+                  if (i === 1) {
+                    return (
+                      <li key={label}>
+                        <button type="button" onClick={() => openEnquiry({ mode: 'sales' })} className={linkClass}>
+                          {label}
+                        </button>
+                      </li>
+                    )
+                  }
+                  if (!companyHrefs[i]) return null
+                  return (
+                    <li key={label}>
+                      <a href={companyHrefs[i]} className={linkClass}>
+                        {label}
+                      </a>
+                    </li>
+                  )
+                })}
               </ul>
             </nav>
             <p className="shrink-0">

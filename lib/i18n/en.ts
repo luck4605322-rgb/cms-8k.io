@@ -133,6 +133,10 @@ export const en = {
         a: "Any player that accepts an M3U playlist or Xtream Codes API login, including VLC, IPTV Smarters, TiviMate, IBO Player, Hot Player, IPTVnator, MyIPTV Player, XCIPTV, GSE Smart IPTV and Perfect Player. MAG provisioning and Enigma2 bouquet exports cover set-top boxes.",
       },
       {
+        q: "What can I check if playback is unstable at busy times?",
+        a: "During evenings or popular live broadcasts, some local networks see higher routing latency or short fluctuations. To narrow it down: confirm the player uses the correct protocol for the line (M3U, Xtream, MAG or Enigma2), check that the line has the intended bouquet assigned, and review the line status and connection history in the console. If the issue persists, send the line ID and time window to support for a manual review. Results depend on the local network, so we cannot guarantee a fix in every case.",
+      },
+      {
         q: "How does line renewal work?",
         a: "Renew one line or run bulk renewals from multi-line management. Credits are deducted from your credit pool at the moment of renewal, and the line keeps its credentials and bouquets.",
       },

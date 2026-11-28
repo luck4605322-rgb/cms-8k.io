@@ -135,6 +135,10 @@ export const fr: Dictionary = {
         a: "Tout lecteur acceptant une playlist M3U ou des identifiants Xtream Codes API, dont VLC, IPTV Smarters, TiviMate, IBO Player, Hot Player, IPTVnator, MyIPTV Player, XCIPTV, GSE Smart IPTV et Perfect Player. Le provisionnement MAG et les exports de bouquets Enigma2 couvrent les décodeurs.",
       },
       {
+        q: "Que vérifier si la lecture est instable aux heures de pointe ?",
+        a: "En soirée ou lors de directs très suivis, certains réseaux locaux connaissent une latence de routage plus élevée ou de brèves fluctuations. Pour cerner le problème : vérifiez que le lecteur utilise le bon protocole pour la ligne (M3U, Xtream, MAG ou Enigma2), que le bouquet prévu est bien attribué à la ligne, puis consultez l’état de la ligne et l’historique de connexion dans la console. Si le problème persiste, transmettez l’ID de ligne et la plage horaire au support pour une vérification manuelle. Le résultat dépend du réseau local ; une résolution ne peut donc pas être garantie dans tous les cas.",
+      },
+      {
         q: "Comment fonctionne le renouvellement des lignes ?",
         a: "Renouvelez une ligne ou plusieurs à la fois depuis la gestion multi-lignes. Les crédits sont débités de votre pool au moment du renouvellement ; la ligne conserve ses identifiants et ses bouquets.",
       },

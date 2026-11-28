@@ -7,6 +7,7 @@ import { buttonVariants } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import { LanguageSwitcher } from './language-switcher'
 import { useLocale } from './locale-provider'
+import { SignInLink } from './sign-in-link'
 
 export function SiteHeader() {
   const { t } = useLocale()
@@ -43,12 +44,7 @@ export function SiteHeader() {
 
         <div className="ml-auto flex shrink-0 items-center gap-2">
           <LanguageSwitcher className="hidden sm:inline-flex" />
-          <a
-            href="#signin"
-            className={cn(buttonVariants({ variant: 'ghost' }), 'hidden h-9 px-3 xl:inline-flex')}
-          >
-            {t.nav.signIn}
-          </a>
+          <SignInLink className={cn(buttonVariants({ variant: 'ghost' }), 'hidden h-9 px-3 xl:inline-flex')} />
           <a
             href="#credits"
             className={cn(buttonVariants(), 'hidden h-9 px-4 sm:inline-flex')}
@@ -86,9 +82,10 @@ export function SiteHeader() {
             </ul>
             <LanguageSwitcher className="self-start sm:hidden" />
             <div className="flex flex-wrap gap-2 sm:hidden">
-              <a href="#signin" className={cn(buttonVariants({ variant: 'outline' }), 'h-10 flex-1 px-4')}>
-                {t.nav.signIn}
-              </a>
+              <SignInLink
+                onNavigate={() => setOpen(false)}
+                className={cn(buttonVariants({ variant: 'outline' }), 'h-10 flex-1 px-4')}
+              />
               <a
                 href="#credits"
                 onClick={() => setOpen(false)}

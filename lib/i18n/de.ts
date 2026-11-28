@@ -135,6 +135,10 @@ export const de: Dictionary = {
         a: "Jeder Player, der eine M3U-Playlist oder einen Xtream-Codes-API-Login akzeptiert, darunter VLC, IPTV Smarters, TiviMate, IBO Player, Hot Player, IPTVnator, MyIPTV Player, XCIPTV, GSE Smart IPTV und Perfect Player. MAG-Provisionierung und Enigma2-Bouquet-Exporte decken Set-Top-Boxen ab.",
       },
       {
+        q: "Was kann ich prüfen, wenn die Wiedergabe zu Stoßzeiten instabil ist?",
+        a: "Abends oder bei beliebten Live-Übertragungen kommt es in manchen lokalen Netzen zu höherer Routing-Latenz oder kurzen Schwankungen. Zur Eingrenzung: Prüfen Sie, ob der Player das passende Protokoll der Linie nutzt (M3U, Xtream, MAG oder Enigma2), ob der Linie das vorgesehene Bouquet zugewiesen ist, und sehen Sie sich Linienstatus und Verbindungsverlauf in der Konsole an. Besteht das Problem weiter, senden Sie Linien-ID und Zeitraum an den Support zur manuellen Prüfung. Das Ergebnis hängt vom lokalen Netz ab, eine Lösung kann daher nicht in jedem Fall garantiert werden.",
+      },
+      {
         q: "Wie funktioniert die Line-Verlängerung?",
         a: "Verlängern Sie einzelne Lines oder mehrere gleichzeitig in der Multi-Line-Verwaltung. Credits werden bei der Verlängerung aus Ihrem Credit-Pool abgebucht; Zugangsdaten und Bouquets bleiben erhalten.",
       },
