@@ -1,7 +1,7 @@
 {
   "name": "Strong 8k",
   "short_name": "Strong 8k",
-  "start_url": "/",
+  "start_url": "/en/",
   "display": "standalone",
   "background_color": "#0b0c0f",
   "theme_color": "#0b0c0f",
