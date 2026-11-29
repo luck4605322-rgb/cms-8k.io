@@ -1,5 +1,12 @@
-﻿/*
+/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=63072000
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Keep crawlers out of binary assets that can never rank as pages
+/_next/static/media/*
+  X-Robots-Tag: noindex
+
+/manifest.webmanifest
+  X-Robots-Tag: noindex
